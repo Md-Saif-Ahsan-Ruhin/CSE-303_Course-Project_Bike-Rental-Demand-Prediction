@@ -32,6 +32,6 @@ Urban bike-sharing systems require accurate demand forecasting to ensure optimal
 * `Project_Presentation.pdf` — Presentation slides summarizing methodology and results.
 
 ## Team Members
-* **Saif Ahsan Ruhin** (`2024-1-60-198`) — Exploratory data analysis, visualization generation, error analysis, and IEEE report preparation.
+* **Md. Saif Ahsan Ruhin** (`2024-1-60-198`) — Exploratory data analysis, visualization generation, error analysis, and IEEE report preparation.
 * **Md. Mahmudul Hasan Fatin** (`2023-3-60-182`) — Dataset preprocessing, feature engineering, baseline & regression modeling, and GitHub repository management.
 
